@@ -1,0 +1,28 @@
+# Core
+python-dotenv==1.0.1
+loguru==0.7.2
+tqdm==4.66.4
+
+# MongoDB
+pymongo==4.7.3
+
+# Supabase
+supabase==2.4.6
+
+# Anthropic (fallback de sesgo)
+anthropic==0.28.0
+
+# Ollama (primario para sesgo, vía API compatible OpenAI)
+openai==1.30.5
+
+# NLP - spaCy
+spacy==3.7.4
+# After install run: python -m spacy download es_core_news_lg
+
+# NLP - pysentimiento
+pysentimiento==0.7.3
+transformers==4.41.2
+torch==2.3.1
+
+# Embeddings
+sentence-transformers==3.0.1
